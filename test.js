@@ -5,12 +5,11 @@
 var tester = require('acme-challenge-test');
 require('dotenv').config();
 
-// Usage: node ./test.js example.com token account
+// Usage: node ./test.js example.com username xxxxxxxxx
 var zone = process.argv[2] || process.env.ZONE;
-
 var challenger = require('./index.js').create({
-	token: process.argv[3] || process.env.TOKEN,
-	account: process.argv[4] || process.env.ACCOUNT
+	username: process.argv[3] || process.env.USERNAME,
+	password: process.argv[4] || process.env.PASSWORD
 });
 
 // The dry-run tests can pass on, literally, 'example.com'
