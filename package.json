@@ -22,7 +22,7 @@
 		"acme",
 		"greenlock"
 	],
-	"author": "AJ ONeal <coolaj86@gmail.com> (https://coolaj86.com/)",
+	"author": "AJ ONeal <coolaj86@gmail.com> (https://coolaj86.com/), Hitesh Walia <hiteshwar.walia@gmail.com",
 	"license": "MPL-2.0",
 	"devDependencies": {
 		"acme-challenge-test": "^3.3.2",

@@ -100,6 +100,7 @@ node ./test.js example.com johndoe xxxxxx
 # Authors
 
 -   AJ ONeal
+-	Hitesh Walia
 
 See AUTHORS for contact info.
 
