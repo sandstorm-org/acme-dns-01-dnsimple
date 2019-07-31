@@ -100,7 +100,7 @@ node ./test.js example.com johndoe xxxxxx
 # Authors
 
 -   AJ ONeal
--	Hitesh Walia
+-   Hitesh Walia
 
 See AUTHORS for contact info.
 
@@ -108,5 +108,6 @@ See AUTHORS for contact info.
 
 [acme-dns-01-dnsimple.js](https://git.coolaj86.com/coolaj86/acme-dns-01-dnsimple.js) | MPL-2.0 | [Terms of Use](https://therootcompany.com/legal/#terms) | [Privacy Policy](https://therootcompany.com/legal/#privacy)
 
+Copyright 2019 Hitesh Walia
 Copyright 2019 AJ ONeal
 Copyright 2019 The Root Group LLC
